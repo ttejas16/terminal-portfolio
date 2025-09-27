@@ -45,6 +45,7 @@ function App() {
                 }
               }}
             />
+            <div className="mx-2 px-2 py-1 bg-neutral-900 text-neutral-400 text-xs rounded-sm">/</div>
           </div>
 
         </section>

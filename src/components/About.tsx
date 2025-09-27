@@ -45,9 +45,9 @@ function About() {
           I prefer to use <span className="text-teal-500">Javascript, Typescript, React</span> but can learn any tech as required.
         </div>
       </div>
-      <div className={`${animatedClassName}`}>
+      <div className={`${animatedClassName} mt-4`}>
         Overall things that I know:
-        <div className="mt-6 grid grid-cols-4 xl:grid-cols-6 w-max">
+        <div className="mt-2 grid grid-cols-4 xl:grid-cols-6 w-max">
           {
             langugages.map((lang, index) => {
               return (

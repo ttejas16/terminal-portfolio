@@ -20,7 +20,7 @@ function AnimatedBorder() {
     // Now apply the transition and animate
     rect.style.transition = 'stroke-dashoffset 1s ease-in-out';
     rect.style.strokeDashoffset = '0';
-  });
+  }, []);
 
   return (
     <div className="w-full h-full">
