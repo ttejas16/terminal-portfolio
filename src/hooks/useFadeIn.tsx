@@ -7,13 +7,13 @@ interface UseFadeInProps {
 }
 
 function useFadeIn({ duration, delay }: UseFadeInProps = { duration: 600, delay: 0 }): {
-  rootRef: React.RefObject<HTMLDivElement | null>,
+  rootRef: React.MutableRefObject<HTMLDivElement | null>,
   animatedClassName: string
 
 } {
   const animatedClassName = useId()
-  const rootRef = useRef<HTMLDivElement>(null);
-  const scopeRef = useRef<Scope>(null);
+  const rootRef = useRef<HTMLDivElement | null>(null);
+  const scopeRef = useRef<Scope | null>(null);
 
   useEffect(() => {
     if (!rootRef.current) return;
